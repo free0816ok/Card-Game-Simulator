@@ -1,0 +1,81 @@
+Please extend the current implementation with the following improvements.
+Do NOT remove or break any existing functionality.
+Focus only on the features described below.
+
+Card Creation Improvements
+Image Upload (No URLs)
+
+When creating a card, the image must be added via file upload, not image URL.
+
+Accepted formats: PNG and JPG.
+
+The uploaded image should be stored in memory and reused wherever the card appears.
+
+Card Preview & Card Album
+
+After creating a card, provide an immediate visual card preview.
+
+Add a Card Album / Card Collection view:
+
+Displays all created cards as visual cards
+
+Cards should be shown in a grid layout
+
+Clicking a card opens a larger preview
+
+This Card Album should be accessible during deck creation.
+
+Battle UI Visual Priority
+Card Image First
+
+In the battle interface, the card image should be the main visual element.
+
+Attack, Health, and Cost values should:
+
+Be clearly readable
+
+Displayed smaller than the card image
+
+Positioned consistently (corners or bottom area)
+
+Deck Stack Display
+Stacked Deck Visual
+
+The deck should be displayed as a stacked pile, not individual cards.
+
+On mouse hover over the deck:
+
+Show a tooltip with the number of remaining cards in the deck
+
+Related Card Zones (Extra Card Pools)
+Creating Related Card Zones
+
+During deck creation, allow the user to:
+
+Create Related Card Zones (e.g. “Summoned Units”, “Extra Monsters”, etc.)
+
+Assign specific cards to each related zone
+
+These zones are separate from the main deck.
+
+Using Related Card Zones in Battle
+
+During battle:
+
+Each player can view their own related card zones
+
+Players may manually summon cards from these zones onto the board
+
+No automatic rules or restrictions should be enforced
+
+UI & Stability Rules
+
+Keep the UI clean and readable.
+
+Do not add turn systems or rule enforcement.
+
+Do not refactor unrelated logic.
+
+Ensure the app remains fully playable in the browser.
+
+The goal is to improve usability and visual clarity while preserving the app as a manual card-testing sandbox.

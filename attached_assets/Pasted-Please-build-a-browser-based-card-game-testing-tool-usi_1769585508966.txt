@@ -1,0 +1,110 @@
+Please build a browser-based card game testing tool using plain HTML, CSS, and JavaScript. This is a local, front-end only web app (no backend, no database, no server). All data can be stored in JavaScript memory.
+
+Project Goal
+
+This app is a custom card game testing tool, not a full rule-enforced game.
+The purpose is to test self-designed cards and card interactions.
+The app should NOT automatically enforce game rules.
+All card effects and game actions will be performed manually by the user.
+
+Step 1 – Core Architecture (MVP, must work)
+
+Please focus on functionality first. Visual design can be very simple.
+
+Card System
+
+A card has:
+
+Name
+
+Image (optional)
+
+Attack (editable at runtime)
+
+Health (editable at runtime)
+
+Cost (display only)
+
+Cards can be created manually in the UI.
+
+Cards can be added to a custom deck.
+
+Players
+
+Two players: Player 1 and Player 2.
+
+Each player has:
+
+Deck area
+
+Hand area
+
+Board (summon area)
+
+Discard pile
+
+Adjustable health (number input or buttons)
+
+Adjustable mana and mana cap (number input)
+
+Gameplay Tools (Manual Control)
+
+Button to draw a card (deck → hand)
+
+Ability to move cards between:
+
+Hand → Board
+
+Board → Discard
+
+Hand → Discard
+
+No turn system
+
+No cost checking
+
+No attack validation
+
+Step 2 – UI Requirements
+
+Clear visual separation for:
+
+Each player
+
+Deck, Hand, Board, Discard
+
+Cards should be displayed as simple rectangles at first.
+
+Editable attack and health values directly on the card.
+
+Step 3 – Code Quality
+
+Use clean, readable JavaScript.
+
+Separate logic into functions.
+
+Add comments explaining key parts of the code.
+
+Keep everything in a single project that can run immediately.
+
+Step 4 – Optional Enhancements (ONLY if Step 1 is stable)
+
+Drag and drop cards between areas.
+
+Simple animations for draw and summon.
+
+Card hover zoom.
+
+Visual style inspired by Hearthstone or Shadowverse (optional).
+
+Important Constraints
+
+Do NOT use external frameworks.
+
+Do NOT require any installation steps.
+
+The project must run immediately when opened in the browser.
+
+Prioritize stability and usability over visual effects.
+
+Please start with a working MVP version that can actually be played and tested. Do not skip the basics in favor of advanced visuals.

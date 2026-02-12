@@ -1,0 +1,89 @@
+1. Hand Area & Battle Area Swap + Face-Down Hand
+
+Swap the vertical positions of:
+
+Battle Area (summoned cards zone)
+
+Hand Area
+
+Hand cards should be face-down by default:
+
+Opponent can see the number of cards in the hand.
+
+Cards remain face-down in the hand area, not folded or collapsed.
+
+On hover, the card flips/expands to show full card front.
+
+2. Card Hover Style & Button Display
+
+When hovering a card during battle:
+
+Card enlarges to very large preview (approx. 80% of Player 1’s battle area height).
+
+Action buttons (Edit Attack/Health/Cost, Return to Hand, Destroy to Discard, Remove from Game, Return to Deck, Summon) remain clickable and functional, positioned beside the card, not overlaying the card image.
+
+Attack, Health, and Cost display must not block the card image; reposition or resize them for clarity.
+
+Ensure full card image is visible during hover.
+
+3. Deck & Player Controls
+
+Remove shuffle, draw, and related card zone buttons from the top-right corner of each player area; these controls are already integrated above the deck.
+
+Keep shuffle/draw buttons small, uniform, and aligned with the related card area above the deck.
+
+4. Player Stats Display
+
+Increase the size of Player Health and Mana/Resource displays.
+
+Ensure these stats remain clearly visible during card hover and other interactions.
+
+5. Hand Card Limit & Stacking
+
+Maximum hand size: 10 cards.
+
+When more than a few cards are in hand:
+
+Cards should partially overlap/stack to fit within the hand area.
+
+Hovering a card should fully expand it, showing the entire card and all details clearly.
+
+6. Discard Pile & Related Cards
+
+Display discard pile as a stack, showing card count on hover.
+
+Clicking the discard pile opens a popup panel, similar to the related card zone.
+
+Cards in the discard popup support hover preview and all action buttons.
+
+7. Miscellaneous Refinements
+
+Battle area borders should be more visible and larger.
+
+When the hand popup is open or hovering a card, it can partially overlap the battle area.
+
+Ensure hand and battle area cards remain draggable for attacks:
+
+Drag one card onto another triggers a small visual effect (shake or impact) but does not calculate combat results.
+
+Maintain a clean, uncluttered interface:
+
+No redundant buttons
+
+Card images remain primary focus
+
+Decorative features (deck cover images, card backs) optional if not feasible.
+
+8. Persistent Storage
+
+Keep all Card Album and Deck data saved in LocalStorage so that reopening the app restores previously created cards and decks.
+
+Game progress (hand, battlefield, current turn) does not need to persist between sessions.
+
+UI & Gameplay Principles
+
+Manual card-testing sandbox: all interactions must allow direct adjustment of card stats (Attack, Health, Cost) anywhere (hand or battlefield).
+
+Hover previews, popups, and action buttons must be fully functional and usable.
+
+Preserve all previously implemented features (related cards, deck building, card creation, hover actions).

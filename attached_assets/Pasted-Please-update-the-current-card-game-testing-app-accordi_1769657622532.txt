@@ -1,0 +1,84 @@
+Please update the current card game testing app according to the following specifications.
+Maintain all existing functionality and manual card-testing features. Do not automate game rules.
+
+1. Left-Side Stats & Reset
+
+Left-side info panel now includes:
+
+Attack, Health, Cost adjustment inputs
+
+RESET button to revert card stats to original values
+
+Remove Attack, Health, Cost display from card image; card image should be fully visible.
+
+Card name displayed at top of the card.
+
+2. Left & Right Side Action Buttons
+
+Maintain all existing left & right action buttons:
+
+Right-side: Summon, Return to Deck Top, Return to Hand, Destroy, Remove from Game
+
+Left-side: Attack, Health, Cost adjustments + RESET
+
+Beautify buttons:
+
+Ensure all buttons fit within their panel frames
+
+Buttons must remain fully clickable in all states (hover, hand, battle)
+
+3. Graveyard / Discard Pile
+
+Hovering discard pile shows popup with all cards stacked.
+
+Expand the popup area so hover previews are fully visible and not clipped.
+
+Keep popup style consistent with Related Card Zone.
+
+4. Player Info & Battle Area
+
+Move player stats (Health, Mana) to the left of battle area.
+
+Ensure visibility even when hand or card hover expands.
+
+5. Hand Area & Card Limit
+
+Maximum hand size: 10 cards.
+
+If a player draws a card when hand is full, extra card goes directly to discard pile.
+
+Increase hand card overlap to fit 10 cards without exceeding UI.
+
+Ensure buttons over hand cards remain clickable, including draw, shuffle, related card toggle.
+
+6. UI & Hover Improvements
+
+Hovered cards:
+
+Card enlarges for full preview.
+
+Info/stats removed from card image, stats are on left panel only.
+
+Right-side action buttons remain accessible.
+
+Hand and battle areas:
+
+Hand cards partially overlap to save space.
+
+Battle area shows up to 7 cards.
+
+Maintain clean interface:
+
+No redundant buttons
+
+Card images remain primary visual focus
+
+Popups for graveyard and related cards properly sized for hover display
+
+7. Additional Functional Logic
+
+Reset button resets attack, health, and cost to original values for selected card.
+
+Hand overflow logic (10 cards) automatically moves excess to discard.
+
+All hover previews and action buttons fully functional and responsive.

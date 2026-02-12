@@ -1,0 +1,99 @@
+Please apply the following final refinements to the card game testing app.
+These are UI/UX improvements and light interaction features.
+Do NOT remove or break existing functionality.
+Decorative features may be skipped if not feasible.
+
+1. Delete with Confirmation (Card & Deck Creation)
+
+In the Card Creation area and Deck Builder:
+
+Add a Delete button for:
+
+Individual cards
+
+Entire decks
+
+When clicking delete, show a confirmation dialog to prevent accidental deletion.
+
+2. Maximum Card Hover Zoom + Discard Count
+
+During battle, when hovering over a card:
+
+Enlarge the card to a very large preview
+
+Target size: approximately 80% of Player 1’s battle area height
+
+Ensure card text and image are clearly readable
+
+Discard pile:
+
+Automatically track the number of cards
+
+On mouse hover, display the current discard count
+
+3. Card Album Enhancements
+
+Add a search function to the Card Album:
+
+Search by card name
+
+Search by cost
+
+For each card in the album:
+
+Add an Edit button (adjust cost / attack / health)
+
+Add a Delete button
+
+Editing from the album should immediately update saved card data.
+
+4. Battle Layout Swap + Drag-to-Attack
+
+Swap the vertical positions of:
+
+Battle area
+
+Hand area
+
+Enable dragging one card onto another card to represent an attack.
+
+No combat calculation is required.
+
+When a card is dropped onto another card:
+
+Play a small visual effect (e.g. shake, impact animation)
+
+5. Visual Polish (Optional – Skip if Not Feasible)
+Deck Presentation
+
+After a deck is completed, allow it to be collapsed.
+
+Display a representative card image as the deck cover.
+
+Card Back
+
+Each deck can upload a custom card back image (9:6 ratio).
+
+The deck pile should display this card back.
+
+Hidden Hand (Face-Down)
+
+Replace the hand popup with a face-down hand display:
+
+Opponent can see the number of cards
+
+Cards are shown face-down using the deck’s card back
+
+When flipped open, card backs remain visible
+
+UI Cleanliness Rules
+
+Keep the battle interface clean and uncluttered.
+
+Avoid duplicate or redundant buttons.
+
+Decorative elements are optional and may be skipped if difficult.
+
+Maintain the app as a manual card-testing sandbox, not an automated rule engine.
+
+Apply these refinements incrementally and preserve overall app stability.

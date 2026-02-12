@@ -1,0 +1,100 @@
+Please refine and fix the existing UI and behavior of the card game testing app according to the following detailed requirements.
+Preserve all current manual-testing functionality. Do not add automatic rule resolution.
+
+1. Player Info Position
+
+Move player information (Health, Mana, etc.) to the top-left corner of the screen.
+
+Ensure it remains visible at all times and does not overlap with card hover previews or popups.
+
+2. Related Card Zone & Graveyard Popups
+
+Current hover popups are too large and interfere with button interaction.
+
+Change behavior:
+
+Graveyard and Related Card Zone should open via click, not hover.
+
+The popup panels should be wider and taller, providing enough space for:
+
+Full card previews
+
+Hover enlargement without clipping
+
+Ensure buttons inside these popups remain fully clickable.
+
+3. Hand Visibility Behavior
+
+The “hide hand” button is not functioning correctly.
+
+Revert to the original collapsible hand area behavior:
+
+Hand area can be collapsed/expanded as a whole.
+
+Do NOT use card back flipping for hiding.
+
+Remove any card-name display from the top of cards.
+
+Hand cards should display no card name on the card itself.
+
+4. Card Name Display Rules
+
+In-game cards:
+
+Do NOT display card name on the card image (top or bottom).
+
+Card Album:
+
+Do NOT show card name at the top.
+
+Display card name only at the bottom of the card.
+
+Top area of album cards reserved for Edit and Delete buttons only.
+
+5. Left-Side Stat Panel Layout & Reset Logic
+
+Fix left-side stat adjustment panel:
+
+Stat controls (Attack, Health, Cost) must stay within panel boundaries.
+
+No buttons or inputs should overflow outside the frame.
+
+RESET button behavior correction:
+
+RESET must restore the card’s original saved values (the values defined when the card was created or loaded into the game).
+
+RESET must NOT reset values to 1 or any hardcoded default.
+
+Ensure RESET works consistently for cards in:
+
+Hand
+
+Battle area
+
+Related card zone
+
+6. Card Album Cleanup
+
+Card Album layout rules:
+
+No card name at the top of cards.
+
+Card name shown only at the bottom.
+
+Edit/Delete buttons remain at the top.
+
+Ensure consistent visual spacing and clean layout.
+
+7. General UI Stability
+
+Hover previews must not block interaction with:
+
+Action buttons
+
+Stat panels
+
+Popup panels
+
+All buttons must remain clickable in all states.
+
+Maintain a clean, readable interface with no redundant UI elements.

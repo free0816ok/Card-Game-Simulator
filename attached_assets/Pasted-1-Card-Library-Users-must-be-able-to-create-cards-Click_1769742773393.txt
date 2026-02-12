@@ -1,0 +1,148 @@
+1. Card Library
+
+Users must be able to create cards.
+
+Clicking “New Card” opens an editor modal with:
+
+Image upload (file upload, not URL)
+
+Editable fields: Cost, Attack, Health
+
+Card name
+
+Card preview in library view:
+
+Show only the card image
+
+Show card name at the bottom only
+
+No stats or overlays on the card image
+
+Interaction:
+
+Click a card → open a large card preview centered on screen
+
+Right-side info panel with:
+
+Editable Cost / Attack / Health
+
+Delete card button
+
+Click again (outside or on card) → return to library grid
+
+2. Decks
+
+Deck editor card preview behavior is identical to Card Library.
+
+No stat overlays on card images.
+
+Adding cards:
+
+Click a card → large centered preview
+
+Top-right button on the enlarged card:
+
+Add to Main Deck
+
+Add to Related Card Zone
+
+(No drag-and-drop required for V1)
+
+3. Battle Mode (Manual Simulation)
+
+After selecting two decks, enter battle mode.
+
+Layout (Player 1 perspective):
+
+Bottom: Hand area
+
+Toggle button to show / hide hand
+
+When hidden, show hand card count
+
+Hand cards are partially overlapped
+
+Left of hand: Main Deck
+
+Stacked display
+
+Hover shows remaining card count
+
+Three small buttons above deck:
+
+Draw
+
+Shuffle
+
+Open Related Card Zone
+
+Right of hand: Discard pile
+
+Stacked display
+
+Click opens discard popup to browse cards
+
+Above hand: Battlefield (Summon Zone)
+
+Max 7 cards
+
+Width equals: deck + hand + discard combined
+
+4. Card Interaction in Battle
+
+For Hand / Battlefield / Discard / Related Zone:
+
+Cards do NOT auto-enlarge on hover
+
+Click a card → open large preview centered on screen
+
+Large preview must include:
+
+Full card image (no stat overlays)
+
+Left tool panel:
+
+Edit Cost / Attack / Health
+
+RESET button (restore original card values)
+
+Right tool panel:
+
+Summon to battlefield
+
+Return to hand
+
+Return to top of deck
+
+Destroy → send to discard
+
+Vanish → remove from current game only
+
+5. Player Info
+
+Center boundary between two players:
+
+Player avatar
+
+Editable Health (default 30)
+
+Editable Mana (default 1 / 10)
+
+No automatic game rules or effect resolution.
+Players manually operate everything.
+
+Scope Reminder (Important)
+
+This is a manual testing simulator, not an automated card game.
+
+No animations, no rule enforcement, no polish.
+
+Prioritize:
+
+Card creation works
+
+Deck building works
+
+Battle loads decks correctly
+
+All card actions are usable
